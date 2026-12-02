@@ -36,10 +36,6 @@ social impact and opportunities for community involvement.
 - CSS Grid
 - Media Queries
 
-## Live Demo
-
-https://kishor-nk.github.io/inamigos-awareness/
-
 ## How to Run
 
 1. Clone or download the repository.
@@ -50,11 +46,6 @@ https://kishor-nk.github.io/inamigos-awareness/
 
 Official website: https://inamigosfoundation.org.in/
 
-## Disclaimer
-
-This is an independent internship awareness project.
-Photographs are illustrative and are not verified images
-of foundation activities.
 
 ## Author
 
