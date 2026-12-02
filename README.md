@@ -1,20 +1,63 @@
-# InAmigos Awareness — Internship Task 1
-An independent, responsive awareness page built with HTML5 and CSS3. No dependencies or JavaScript.
 
-## Run locally
-Extract the ZIP, open the folder in VS Code, then open index.html in your browser or use Live Server.
+# InAmigos Foundation – NGO Awareness Website
 
-## Publish
-Create a GitHub repository, upload the contents of this folder (including images), then go to Settings > Pages > Deploy from a branch > main / root > Save. Use the published URL for submission.
+A responsive NGO awareness website developed as part of
+Task 1 of my Web Development Internship at InAmigos Foundation.
 
-## Content sources
-- https://inamigosfoundation.org.in/
-- https://inamigosfoundation.org.in/about
+## Objective
 
-The six featured projects and founding details are based on official information. Impact statements describe intended outcomes, not independently measured results. All SVG graphics are original illustrations, not NGO event photos. Replace them with authorized photographs if required. Volunteer enquiry opens the visitor's email client; there is no backend or donation processing.
+To spread awareness about the foundation's initiatives,
+social impact and opportunities for community involvement.
 
-## Before submission
-Check desktop and mobile layout, verify links, confirm any social media research required by the internship, capture screenshots, share a regular LinkedIn post tagging the foundation, and upload screenshots, source and live URL to your Drive folder.
+## Featured Initiatives
 
-## Project photography
-The six project cards use user-supplied WebP photographs stored locally in images/. These are illustrative; verify image usage rights before public submission. The hero retains its original SVG illustration.
+- Project Sewa – Essential Support
+- Project BachpanShala – Child Development
+- Project Jeev – Animal Welfare
+- Project Udaan – Women's Empowerment
+- Project Prakriti – Environmental Care
+- Project Vikas – Career Readiness
+
+## Features
+
+- Responsive and user-friendly design
+- Modern hero section
+- Project cards with photographs
+- Social impact section
+- Volunteer and support options
+- Smooth scrolling and hover effects
+- Professional footer
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- CSS Flexbox
+- CSS Grid
+- Media Queries
+
+## Live Demo
+
+https://kishor-nk.github.io/inamigos-awareness/
+
+## How to Run
+
+1. Clone or download the repository.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
+
+## Reference
+
+Official website: https://inamigosfoundation.org.in/
+
+## Disclaimer
+
+This is an independent internship awareness project.
+Photographs are illustrative and are not verified images
+of foundation activities.
+
+## Author
+
+Kishor Naredla
+
+GitHub: https://github.com/kishor-nk
