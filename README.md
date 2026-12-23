@@ -23,7 +23,7 @@ social impact and opportunities for community involvement.
 - Responsive and user-friendly design
 - Modern hero section
 - Project cards with photographs
-- Social impact section
+- Social impact sectio
 - Volunteer and support options
 - Smooth scrolling and hover effects
 - Professional footer
